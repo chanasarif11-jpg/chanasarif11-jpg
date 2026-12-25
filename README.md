@@ -10,6 +10,16 @@
 
 <br/>
 
+<br/>
+
+<a href="https://au.edu.pk/">
+  <img src="https://thumb.wikimedia.org/wikipedia/en/thumb/6/61/Air_University_Pakistan_Insignia.png/250px-Air_University_Pakistan_Insignia.png" width="120" alt="Air University logo" />
+</a>
+
+### Air University
+**Aerospace and Aviation Campus, Kamra**  
+National Cyber Security Academy (NCSA)
+
 <img src="https://img.shields.io/badge/BS-Cyber%20Security-0B2340?style=for-the-badge&logo=shield&logoColor=white" alt="BS Cyber Security" />
 <img src="https://img.shields.io/badge/Air%20University-Kamra%20%7C%20NCSA-12365E?style=for-the-badge&logo=academia&logoColor=white" alt="Air University Kamra NCSA" />
 <img src="https://img.shields.io/badge/Islamabad-Pakistan-1F7A8C?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Islamabad Pakistan" />
