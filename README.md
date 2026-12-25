@@ -90,8 +90,8 @@ I enjoy connecting theory with practice: analysing how attacks happen, preservin
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=chanasarif11-jpg&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B2340&title_color=ffffff&text_color=dbeafe&icon_color=38bdf8" alt="Muhammad Anas GitHub statistics" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chanasarif11-jpg&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B2340&title_color=ffffff&text_color=dbeafe" alt="Most used languages" />
+<img height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=chanasarif11-jpg&theme=tokyonight" alt="Muhammad Anas GitHub statistics" />
+<img height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=chanasarif11-jpg&theme=tokyonight" alt="Most used languages" />
 
 <br/>
 
