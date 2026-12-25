@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B2340,50:12365E,100:1F7A8C&height=220&section=header&text=Muhammad%20Anas&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Cyber%20Security%20Student%20%7C%20Blockchain%20Developer%20%7C%20Digital%20Forensics%20Enthusiast&descAlignY=58&descSize=17" width="100%" alt="Muhammad Anas banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B2340,50:12365E,100:1F7A8C&height=220&section=header&text=Muhammad%20Anas&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Cyber%20Security%20%7C%20GRC%20%7C%20Network%20Security%20%7C%20Digital%20Forensics%20%7C%20Blockchain&descAlignY=58&descSize=17" width="100%" alt="Muhammad Anas banner" />
 
 <br/>
 
@@ -24,7 +24,11 @@ I am a **BS Cyber Security student** at **Air University, Aerospace and Aviation
 
 My current focus areas are:
 
-- 🔐 **Cyber Security** — network security, cryptography, operating systems, and secure software design
+- 🏛️ **Governance, Risk & Compliance (GRC)** — risk assessment, security policies, ISO/IEC 27001, NIST Cybersecurity Framework, audits, and compliance
+- 🌐 **Network Security** — firewalls, VPNs, network segmentation, IDS/IPS, traffic analysis, and secure network design
+- 🔐 **Cyber Security** — cryptography, operating systems, identity and access management (IAM), and secure software design
+- 🛡️ **Security Operations** — SOC concepts, SIEM monitoring, log analysis, threat detection, and incident response
+- 🎯 **Vulnerability Management** — vulnerability assessment, risk prioritisation, patch management, and security hardening
 - 🔎 **Digital Forensics** — evidence preservation, timeline reconstruction, attribution, and incident response
 - ⛓️ **Blockchain Development** — Solidity smart contracts, Ethereum, MetaMask, and Ethers.js
 - ⚡ **Parallel Computing** — CUDA, GPU programming, and performance-focused simulations
@@ -33,6 +37,32 @@ My current focus areas are:
 > My goal is to build technology that is not only functional, but also **secure, transparent, and trustworthy**.
 
 ---
+
+---
+
+## ⭐ Top Skills
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/GRC-Governance%20%7C%20Risk%20%7C%20Compliance-0B2340?style=for-the-badge&logo=shield&logoColor=white" alt="GRC" />
+<img src="https://img.shields.io/badge/Network%20Security-Firewalls%20%7C%20VPN%20%7C%20IDS%2FIPS-12365E?style=for-the-badge&logo=cisco&logoColor=white" alt="Network Security" />
+<img src="https://img.shields.io/badge/Digital%20Forensics-Evidence%20%7C%20Timeline%20%7C%20Attribution-1F7A8C?style=for-the-badge&logo=search&logoColor=white" alt="Digital Forensics" />
+<br/>
+<img src="https://img.shields.io/badge/Incident%20Response-Detection%20%7C%20Containment%20%7C%20Recovery-0B2340?style=for-the-badge&logo=alert&logoColor=white" alt="Incident Response" />
+<img src="https://img.shields.io/badge/Risk%20Assessment-ISO%2027001%20%7C%20NIST%20CSF-12365E?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Risk Assessment" />
+<img src="https://img.shields.io/badge/Blockchain%20Security-Solidity%20%7C%20Smart%20Contracts-1F7A8C?style=for-the-badge&logo=ethereum&logoColor=white" alt="Blockchain Security" />
+
+</div>
+
+| Domain | Skills |
+|---|---|
+| **Governance, Risk & Compliance (GRC)** | Risk assessment, risk register, security policies, ISO/IEC 27001, NIST CSF, compliance audits, PECA awareness |
+| **Network Security** | TCP/IP, firewalls, VPN, network segmentation, IDS/IPS, Wireshark traffic analysis, secure network architecture |
+| **Digital Forensics & Incident Response** | Evidence preservation, chain of custody, timeline reconstruction, log analysis, attribution, ransomware response |
+| **Security Operations** | SOC fundamentals, SIEM concepts, threat detection, alert triage, vulnerability assessment, patch management |
+| **Cryptography & IAM** | Encryption, hashing, digital signatures, PKI concepts, MFA, access control, identity security |
+| **Blockchain Development** | Solidity, Ethereum, MetaMask, Ethers.js, smart-contract security, decentralized applications (DApps) |
+| **Programming & Systems** | Python, JavaScript, C++, HTML, CSS, Linux, operating systems, CUDA parallel computing |
 
 ## 🛠️ Tech Stack
 
@@ -55,6 +85,13 @@ My current focus areas are:
 <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
 <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
 <img src="https://img.shields.io/badge/CUDA-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="CUDA" />
+
+### Security Tools
+<img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark" />
+<img src="https://img.shields.io/badge/Nmap-0E83CD?style=for-the-badge&logo=nmap&logoColor=white" alt="Nmap" />
+<img src="https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" alt="Burp Suite" />
+<img src="https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali Linux" />
+<img src="https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white" alt="Splunk" />
 
 </div>
 
@@ -103,7 +140,7 @@ I enjoy connecting theory with practice: analysing how attacks happen, preservin
 
 ## 🎯 2026 Goals
 
-- [ ] Strengthen practical skills in digital forensics and incident response
+- [ ] Strengthen practical skills in GRC, network security, digital forensics and incident response
 - [ ] Build and audit more secure Solidity smart contracts
 - [ ] Improve CUDA and parallel-programming performance skills
 - [ ] Publish well-documented university and personal projects
