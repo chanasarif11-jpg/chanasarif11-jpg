@@ -58,7 +58,7 @@ My current focus areas are:
 |---|---|
 | **Governance, Risk & Compliance (GRC)** | Risk assessment, risk register, security policies, ISO/IEC 27001, NIST CSF, compliance audits, PECA awareness |
 | **Network Security** | TCP/IP, firewalls, VPN, network segmentation, IDS/IPS, Wireshark traffic analysis, secure network architecture |
-| **Digital Forensics & Incident Response** | Evidence preservation, chain of custody, timeline reconstruction, log analysis, attribution, ransomware response |
+| **Digital Forensics & Incident Response** | Evidence preservation, chain of custody, timeline reconstruction, log analysis, attribution, ransomware response, FTK Imager, Autopsy, EnCase, Volatility, Cellebrite |
 | **Security Operations** | SOC fundamentals, SIEM concepts, threat detection, alert triage, vulnerability assessment, patch management |
 | **Cryptography & IAM** | Encryption, hashing, digital signatures, PKI concepts, MFA, access control, identity security |
 | **Blockchain Development** | Solidity, Ethereum, MetaMask, Ethers.js, smart-contract security, decentralized applications (DApps) |
@@ -92,6 +92,33 @@ My current focus areas are:
 <img src="https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" alt="Burp Suite" />
 <img src="https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali Linux" />
 <img src="https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white" alt="Splunk" />
+
+### 🔎 Digital Forensics Tools
+<img src="https://img.shields.io/badge/FTK%20Imager-Disk%20Imaging-0B2340?style=for-the-badge&logo=shield&logoColor=white" alt="FTK Imager" />
+<img src="https://img.shields.io/badge/Autopsy-Digital%20Forensics-12365E?style=for-the-badge&logo=search&logoColor=white" alt="Autopsy" />
+<img src="https://img.shields.io/badge/EnCase-Forensic%20Investigation-1F7A8C?style=for-the-badge&logo=shield&logoColor=white" alt="EnCase" />
+<img src="https://img.shields.io/badge/Magnet%20AXIOM-Artifact%20Analysis-0B2340?style=for-the-badge&logo=magnet&logoColor=white" alt="Magnet AXIOM" />
+<br/>
+<img src="https://img.shields.io/badge/Volatility-Memory%20Forensics-12365E?style=for-the-badge&logo=python&logoColor=white" alt="Volatility" />
+<img src="https://img.shields.io/badge/The%20Sleuth%20Kit-File%20System%20Forensics-1F7A8C?style=for-the-badge&logo=linux&logoColor=white" alt="The Sleuth Kit" />
+<img src="https://img.shields.io/badge/Cellebrite-Mobile%20Forensics-0B2340?style=for-the-badge&logo=android&logoColor=white" alt="Cellebrite" />
+<img src="https://img.shields.io/badge/ExifTool-Metadata%20Analysis-12365E?style=for-the-badge&logo=exif&logoColor=white" alt="ExifTool" />
+<br/>
+<img src="https://img.shields.io/badge/X--Ways%20Forensics-Disk%20Analysis-1F7A8C?style=for-the-badge&logo=windows&logoColor=white" alt="X-Ways Forensics" />
+<img src="https://img.shields.io/badge/Bulk%20Extractor-Data%20Carving-0B2340?style=for-the-badge&logo=search&logoColor=white" alt="Bulk Extractor" />
+<img src="https://img.shields.io/badge/PhotoRec%20%2F%20TestDisk-Data%20Recovery-12365E?style=for-the-badge&logo=files&logoColor=white" alt="PhotoRec TestDisk" />
+<img src="https://img.shields.io/badge/SIFT%20%2F%20CAINE-Forensic%20Workstations-1F7A8C?style=for-the-badge&logo=linux&logoColor=white" alt="SIFT CAINE" />
+
+| Forensic Area | Tools |
+|---|---|
+| **Disk Imaging & Acquisition** | FTK Imager, Guymager, write-blockers, hashing (SHA-256) |
+| **Disk & File-System Analysis** | Autopsy, EnCase, X-Ways Forensics, The Sleuth Kit |
+| **Memory Forensics** | Volatility Framework |
+| **Mobile Forensics** | Cellebrite, Magnet AXIOM |
+| **Network Forensics** | Wireshark, tcpdump, Zeek |
+| **Metadata & Data Recovery** | ExifTool, Bulk Extractor, PhotoRec, TestDisk |
+| **Forensic Environments** | SANS SIFT Workstation, CAINE, Kali Linux |
+
 
 </div>
 
